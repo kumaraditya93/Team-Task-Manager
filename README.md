@@ -12,7 +12,7 @@ Full-stack team task manager with **role-based access control** (Admin / Member)
 ## Features
 
 - **Authentication:** signup (name, email, password, confirm password), login (email, password), bcrypt password hashing via Django, JWT access/refresh tokens, protected frontend routes.
-- **RBAC:** **Admin** — full project/task CRUD, assign tasks, view all data. **Member** — see projects they belong to, see **only assigned tasks**, update **task status** only (backend enforced).
+- **RBAC:** **Admin** —(Email- aditya@gmail.com/ Password- Aditya) full project/task CRUD, assign tasks, view all data. **Member** — see projects they belong to, see **only assigned tasks**, update **task status** only (backend enforced).
 - **Projects:** name, description, team members (M2M), created-by, created-at timestamps.
 - **Tasks:** title, description, status (`todo` | `in_progress` | `completed`), due date, assignee, linked project; overdue logic on the dashboard.
 - **Dashboard:** totals, completed, pending, overdue counts, status summary, recent tasks, overdue list.
